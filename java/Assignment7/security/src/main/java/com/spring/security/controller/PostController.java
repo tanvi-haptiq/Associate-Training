@@ -4,7 +4,7 @@ package com.spring.security.controller;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-
+//PostController
 @RestController
 @RequestMapping("/posts")
 public class PostController {

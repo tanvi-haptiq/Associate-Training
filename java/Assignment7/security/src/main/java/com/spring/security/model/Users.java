@@ -2,7 +2,7 @@ package com.spring.security.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
-
+//Users
 @Entity
 public class Users {
 @Id

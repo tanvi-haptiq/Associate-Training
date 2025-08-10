@@ -1,5 +1,5 @@
 package com.spring.security.controller;
-
+//AuthResponse
 public class AuthResponse {
     private String username;
     private String jwtToken;

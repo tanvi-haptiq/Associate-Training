@@ -1,5 +1,13 @@
 package com.spring.security.config;
 
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+//AuthRequest
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class AuthRequest {
 
 

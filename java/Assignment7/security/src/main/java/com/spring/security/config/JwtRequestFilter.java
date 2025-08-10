@@ -16,6 +16,7 @@ import org.springframework.web.filter.OncePerRequestFilter;
 import java.io.IOException;
 import java.util.List;
 
+//JwtRequestFilter
 @Component
 public class JwtRequestFilter extends OncePerRequestFilter {
     @Autowired

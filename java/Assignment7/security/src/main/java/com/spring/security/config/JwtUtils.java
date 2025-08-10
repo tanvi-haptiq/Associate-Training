@@ -7,14 +7,16 @@ import org.springframework.stereotype.Component;
 import java.nio.charset.StandardCharsets;
 
 import java.util.Date;
-
+//JwtUtils
 @Component
 public class JwtUtils {
+    //Add as Bearer Token in Authorization while hitting http://localhost:8080/posts
     private final String SECRET = "adbhj450kkjzngdjdsjdsfnjfdsn";
     public String generateToken(String username, String role) {
         return Jwts.builder()
                 .setSubject(username)
-                .claim("role", role)
+                //Added ROLE_ prefix
+                .claim("role", "ROLE_"+ role)
                 .setIssuedAt(new Date(System.currentTimeMillis()))
                 .setExpiration(new Date(System.currentTimeMillis() + 60 * 60 * 1000)) // 1hr
                 .signWith(SignatureAlgorithm.HS256, SECRET)
